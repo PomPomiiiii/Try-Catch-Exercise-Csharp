@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Try-Catch Exercise\bin\Debug\net10.0\Try-Catch Exercise.exe
+C:\Users\kiell\Desktop\Try-Catch Exercise\bin\Debug\net10.0\Try-Catch Exercise.deps.json
+C:\Users\kiell\Desktop\Try-Catch Exercise\bin\Debug\net10.0\Try-Catch Exercise.runtimeconfig.json
+C:\Users\kiell\Desktop\Try-Catch Exercise\bin\Debug\net10.0\Try-Catch Exercise.dll
+C:\Users\kiell\Desktop\Try-Catch Exercise\bin\Debug\net10.0\Try-Catch Exercise.pdb
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.dll
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\refint\Try-Catch Exercise.dll
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.pdb
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\Try-Catch Exercise.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Try-Catch Exercise\obj\Debug\net10.0\ref\Try-Catch Exercise.dll

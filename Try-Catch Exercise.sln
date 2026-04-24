@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Try-Catch Exercise", "Try-Catch Exercise.csproj", "{CE4233DA-CA16-CBD0-5D8F-030C0501D13F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE4233DA-CA16-CBD0-5D8F-030C0501D13F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE4233DA-CA16-CBD0-5D8F-030C0501D13F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE4233DA-CA16-CBD0-5D8F-030C0501D13F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE4233DA-CA16-CBD0-5D8F-030C0501D13F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F282A2D-2022-4D0C-B255-BC23D04F42EF}
+	EndGlobalSection
+EndGlobal
